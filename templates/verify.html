@@ -1,0 +1,19 @@
+<h2>Transaction Verification</h2>
+
+<table border="1">
+    <tr>
+        <th>Sender</th>
+        <th>Receiver</th>
+        <th>Amount</th>
+        <th>Status</th>
+    </tr>
+
+    {% for item in results %}
+    <tr>
+        <td>{{ item.data.sender }}</td>
+        <td>{{ item.data.receiver }}</td>
+        <td>{{ item.data.amount }}</td>
+        <td>{{ item.status }}</td>
+    </tr>
+    {% endfor %}
+</table>
